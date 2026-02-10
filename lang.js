@@ -9,7 +9,7 @@ const translations = {
         
         // Hero section
         heroTitle: 'CHEMICKÉ INOVÁCIE PRE VÁŠ POKROK',
-        heroSubtitle: 'Moderné riešenia, certifikovaná kvalita a odborné poradenstvo pre váš priemysel.',
+        heroSubtitle: 'Spoľahlivé chemické riešenia, certifikovaná kvalita a odborné poradenstvo pre priemysel aj laboratóriá.',
         
         // Features
         reliability: 'SPOĽAHLIVOSŤ',
@@ -44,20 +44,20 @@ const translations = {
         exclusiveDistributorText: 'Oficiálny partner viacerých prémiumových značiek v sektore chemických produktov.',
         
         // Footer
-        information: 'Informácie',
+        information: 'INFORMÁCIE',
         termsConditions: 'Všeobecné obchodné podmienky',
         privacyCookies: 'Ochrana osobných údajov a Cookies',
         complaintsProcedure: 'Reklamačný poriadok',
         withdrawalForm: 'Formulár na odstúpenie od zmluvy',
         complaintForm: 'Reklamačný formulár',
         
-        quickLinks: 'Rýchle odkazy',
+        quickLinks: 'RÝCHLE ODKAZY',
         homeFooter: 'Domov',
         aboutFooter: 'O nás',
         contactFooter: 'Kontakty',
         discounts: 'Zľavy',
         
-        contactInfo: 'Kontaktné informácie',
+        contactInfo: 'KONTAKTNÉ INFORMÁCIE',
         companyName: 'STELACHEM spol. s r.o.',
         companyAddress: 'Karpatská nám. 10A 831 06 Bratislava',
         facturatecompanyAddress: 'Fakturačná adresa: Karpatská nám. 10A<br>831 06 Bratislava',
@@ -65,8 +65,8 @@ const translations = {
         ncompanyAddress: 'Adresa prevádzky: Glejovka 18<br>902 03 Pezinok',
         phone: '00421 903 481 012',
         email: 'stelachem@stelachem.sk',
-        openingHours: 'Otváracie hodiny',
-        firmLabel: 'FIRMA',
+        openingHours: 'OTVÁRACIE HODINY',
+        firmLabel: 'STELACHEM',
         warehouseLabel: 'SKLAD',
         hoursCompanyWeekdays: 'Po – Št: 7:00 – 15:30',
         hoursCompanyFriday: 'Pi: 7:00 – 13:00',
@@ -95,39 +95,39 @@ const translations = {
         certificatesTitle: 'CERTIFIKÁTY KVALITY A ENVIRONMENTU',
         certificatesSubtitle: 'Kliknite na certifikát a otvorí sa PDF dokument.',
         certIso9001EnTitle: 'ISO 9001:2015 – EN',
-        certIso9001EnText: 'Systém manažérstva kvality v angličtine.',
+        certIso9001EnText: 'Systém manažérstva kvality v anglickom jazyku.',
         certIso9001SkTitle: 'ISO 9001:2015 – SK',
-        certIso9001SkText: 'Systém manažérstva kvality v slovenčine.',
+        certIso9001SkText: 'Systém manažérstva kvality v slovenskom jazyku.',
         certIso14001EnTitle: 'ISO 14001:2015 – EN',
-        certIso14001EnText: 'Systém environmentálneho manažérstva v angličtine.',
+        certIso14001EnText: 'Systém environmentálneho manažérstva v anglickom jazyku.',
         certIso14001SkTitle: 'ISO 14001:2015 – SK',
-        certIso14001SkText: 'Systém environmentálneho manažérstva v slovenčine.',
+        certIso14001SkText: 'Systém environmentálneho manažérstva v slovenskom jazyku.',
 
         // Signature section (home)
-        signatureEyebrow: 'Pre laboratóriá aj výrobu',
+        signatureEyebrow: 'PRE LABORATÓRIÁ AJ VÝROBU',
         signatureTitle: 'MODERNÁ CHÉMIA, ISTOTA V KAŽDOM KROKU',
         signatureSubtitle: 'Spájame overených výrobcov, precíznu logistiku a odborné poradenstvo, aby ste mali stabilné výsledky a pokojný chod laboratória.',
-        signatureCard1Title: 'Spoľahlivosť, ktorú vidíte v meraní',
+        signatureCard1Title: 'SPOĽAHLIVOSŤ, KTORÚ VIDÍTE V MERANÍ',
         signatureCard1Text: 'Každá dodávka prechádza kontrolou kvality a je dohľadateľná od výrobcu až po vaše pracovisko.',
         signatureCard1Tag1: 'Traceability',
         signatureCard1Tag2: 'Stabilné šarže',
-        signatureCard2Title: 'Odborné poradenstvo s jasným cieľom',
+        signatureCard2Title: 'ODBORNÉ PORADENSTVO S JASNÝM CIEĽOM',
         signatureCard2Text: 'Pomôžeme vám vybrať správne chemikálie, nastaviť proces a nájsť riešenie, ktoré šetrí čas aj rozpočet.',
         signatureCard2Tag1: 'Konzultácie',
         signatureCard2Tag2: 'Riešenia na mieru',
-        signatureCard3Title: 'Široký sortiment pre celý cyklus práce',
+        signatureCard3Title: 'ŠIROKÝ SORTIMENT PRE CELÝ CYKLUS PRÁCE',
         signatureCard3Text: 'Od základných činidiel po špeciality, prístroje a spotrebný materiál. Všetko pripravené pre efektívny chod laboratória.',
         signatureCard3Tag1: 'Komplexná ponuka',
         signatureCard3Tag2: 'Rýchla dostupnosť',
-        signatureCard4Title: 'Výhradný distribútor pre firmu Mikrochem',
+        signatureCard4Title: 'VÝHRADNÝ DISTRIBÚTOR PRE FIRMU MIKROCHEM',
         signatureCard4Text: 'Zabezpečujeme originálne produkty Mikrochem s plnou dokumentáciou, stabilnými šaržami a rýchlou dostupnosťou.',
         signatureCard4Tag1: 'MIKROCHEM',
         signatureCard4Tag2: 'Oficiálny partner',
-        signatureMetric1Title: 'Certifikovaná kvalita',
+        signatureMetric1Title: 'CERTIFIKOVANÁ KVALITA',
         signatureMetric1Text: 'Overené normy a postupy',
-        signatureMetric2Title: 'Individuálny prístup',
+        signatureMetric2Title: 'INDIVIDUÁLNY PRÍSTUP',
         signatureMetric2Text: 'Riešenia podľa vašich potrieb',
-        signatureMetric3Title: 'Dlhoročná prax',
+        signatureMetric3Title: 'DLHOROČNÁ PRAX',
         signatureMetric3Text: 'Stabilný partner pre laboratóriá',
 
         heroPrevLabel: 'Predchádzajúci',
@@ -137,7 +137,7 @@ const translations = {
             {
                 image: 'assets/images/chemia.jpg',
                 title: 'Chemikálie',
-                text: 'Základné aj špecializované chemikálie pre výrobu, výskum a analýzu – od objemových činidiel až po vysoko čisté špičkové produkty.'
+                text: 'Základné aj špecializované chemikálie pre výrobu, výskum a analýzu.'
             },
             {
                 image: 'assets/images/spotrebnymaterial.avif',
@@ -158,10 +158,10 @@ const translations = {
         aboutStat1Title: '20+ rokov',
         aboutStat1Text: 'praxe v odbore',
         aboutStat2Title: 'Exkluzívni partneri',
-        aboutStat2Text: 'MIKROCHEM, ACROS, Thermo',
+        aboutStat2Text: 'MIKROCHEM, ACROS, ThermoFisher',
         aboutStat3Title: 'Spoľahlivé dodávky',
-        aboutStat3Text: 'stabilné dodacie okná',
-        aboutHighlight1Title: 'PORTFÓLIO PRIPRAVENÉ PRE LAB',
+        aboutStat3Text: 'stabilné dodacie lehoty',
+        aboutHighlight1Title: 'PORTFÓLIO PRIPRAVENÉ PRE LABORATÓRIÁ',
         aboutHighlight1Text: 'Reagencie, prístroje a spotrebný materiál vybrané pre každodenné laboratórne procesy a regulované prostredie.',
         aboutHighlight2Title: 'KVALITA NA PRVOM MIESTE',
         aboutHighlight2Text: 'Audity, dokumentácia a dohľadateľnosť, ktoré udržia vašu prácu v súlade a spoľahlivú.',
@@ -201,7 +201,7 @@ const translations = {
         
         // Hero section
         heroTitle: 'CHEMICAL INNOVATIONS FOR YOUR PROGRESS',
-        heroSubtitle: 'Modern solutions, certified quality and expert advice for your industry.',
+        heroSubtitle: 'Reliable chemical solutions, certified quality, and expert guidance for industry and labs.',
         
         // Features
         reliability: 'RELIABILITY',
@@ -236,20 +236,20 @@ const translations = {
         exclusiveDistributorText: 'Official partner of several premium brands in the chemical products sector.',
         
         // Footer
-        information: 'Information',
+        information: 'INFORMATION',
         termsConditions: 'Terms and Conditions',
         privacyCookies: 'Data Protection and Cookies',
         complaintsProcedure: 'Complaint Procedure',
         withdrawalForm: 'Withdrawal Form',
         complaintForm: 'Complaint Form',
         
-        quickLinks: 'Quick Links',
+        quickLinks: 'QUICK LINKS',
         homeFooter: 'Home',
         aboutFooter: 'About Us',
         contactFooter: 'Contact',
         discounts: 'Discounts',
         
-        contactInfo: 'Contact Information',
+        contactInfo: 'CONTACT INFORMATION',
         companyName: 'STELACHEM spol. s r.o.',
         companyAddress: 'Karpatská nám. 10A 831 06 Bratislava',
         facturatecompanyAddress: 'Billing address: Karpatská nám. 10A<br>831 06 Bratislava',
@@ -257,8 +257,8 @@ const translations = {
         ncompanyAddress: 'Operating address: Glejovka 18<br>902 03 Pezinok',
         phone: '00421 903 481 012',
         email: 'stelachem@stelachem.sk',
-        openingHours: 'Opening Hours',
-        firmLabel: 'COMPANY',
+        openingHours: 'OPENING HOURS',
+        firmLabel: 'STELACHEM',
         warehouseLabel: 'WAREHOUSE',
         hoursCompanyWeekdays: 'Mon – Thu: 7:00 – 15:30',
         hoursCompanyFriday: 'Fri: 7:00 – 13:00',
@@ -296,30 +296,30 @@ const translations = {
         certIso14001SkText: 'Environmental management system in Slovak.',
 
         // Signature section (home)
-        signatureEyebrow: 'For labs and industry',
-        signatureTitle: 'Modern chemistry, confidence at every step',
+        signatureEyebrow: 'FOR LABS AND INDUSTRY',
+        signatureTitle: 'MODERN CHEMISTRY, CONFIDENCE AT EVERY STEP',
         signatureSubtitle: 'We connect trusted manufacturers, precise logistics, and expert guidance so your lab delivers stable results with calm, reliable operations.',
-        signatureCard1Title: 'Reliability you can see in the data',
+        signatureCard1Title: 'RELIABILITY YOU CAN SEE IN THE DATA',
         signatureCard1Text: 'Every delivery is quality-checked and traceable from manufacturer to your bench.',
         signatureCard1Tag1: 'Traceability',
         signatureCard1Tag2: 'Stable batches',
-        signatureCard2Title: 'Expert guidance with a clear outcome',
+        signatureCard2Title: 'EXPERT GUIDANCE WITH A CLEAR OUTCOME',
         signatureCard2Text: 'We help you choose the right chemicals, set the process, and find a solution that saves time and budget.',
         signatureCard2Tag1: 'Consulting',
         signatureCard2Tag2: 'Tailored solutions',
-        signatureCard3Title: 'Wide assortment for the full workflow',
+        signatureCard3Title: 'WIDE ASSORTMENT FOR THE FULL WORKFLOW',
         signatureCard3Text: 'From reagents and specialties to instruments and consumables. Everything ready for an efficient lab cycle.',
         signatureCard3Tag1: 'Complete portfolio',
         signatureCard3Tag2: 'Fast availability',
-        signatureCard4Title: 'Exclusive distributor for Mikrochem',
+        signatureCard4Title: 'EXCLUSIVE DISTRIBUTOR FOR MIKROCHEM',
         signatureCard4Text: 'We deliver original Mikrochem products with full documentation, stable batches, and fast availability.',
         signatureCard4Tag1: 'MIKROCHEM',
         signatureCard4Tag2: 'Official partner',
-        signatureMetric1Title: 'Certified quality',
+        signatureMetric1Title: 'CERTIFIED QUALITY',
         signatureMetric1Text: 'Validated standards',
-        signatureMetric2Title: 'Individual approach',
+        signatureMetric2Title: 'INDIVIDUAL APPROACH',
         signatureMetric2Text: 'Solutions that fit you',
-        signatureMetric3Title: 'Years of experience',
+        signatureMetric3Title: 'YEARS OF EXPERIENCE',
         signatureMetric3Text: 'Stable partner for labs',
 
         heroPrevLabel: 'Previous',
@@ -350,9 +350,9 @@ const translations = {
         aboutStat1Title: '20+ years',
         aboutStat1Text: 'industry practice',
         aboutStat2Title: 'Exclusive partners',
-        aboutStat2Text: 'MIKROCHEM, ACROS, Thermo',
+        aboutStat2Text: 'MIKROCHEM, ACROS, ThermoFisher',
         aboutStat3Title: 'Reliable delivery',
-        aboutStat3Text: 'stable supply windows',
+        aboutStat3Text: 'stable delivery times',
         aboutHighlight1Title: 'LAB-READY PORTFOLIO',
         aboutHighlight1Text: 'Reagents, instruments, and consumables selected for daily lab workflows and regulated environments.',
         aboutHighlight2Title: 'QUALITY-FIRST PROCESS',
@@ -404,10 +404,20 @@ function updatePageLanguage(lang) {
     const t = translations[lang];
     
     // Update nav links
+    const htmlKeys = new Set([
+        'facturatecompanyAddress',
+        'postalcompanyAddress',
+        'ncompanyAddress'
+    ]);
+
     document.querySelectorAll('[data-i18n]').forEach(el => {
         const key = el.getAttribute('data-i18n');
         if (t[key]) {
-            el.textContent = t[key];
+            if (htmlKeys.has(key)) {
+                el.innerHTML = t[key];
+            } else {
+                el.textContent = t[key];
+            }
         }
     });
 

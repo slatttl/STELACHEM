@@ -511,7 +511,12 @@ a {
     display: inline-block;
     box-shadow: 0 10px 32px rgba(0,0,0,0.55);
 }
-.hero--flashcards .hero-content p { font-size: 15px; opacity: 0.95; }
+.hero--flashcards .hero-content p {
+    font-size: 15px;
+    opacity: 1;
+    color: var(--brand-red-light);
+    text-shadow: 0 4px 16px rgba(0,0,0,0.55);
+}
 
 .hero--flashcards .hero-content {
     max-width: 520px;
