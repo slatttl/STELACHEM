@@ -110,6 +110,7 @@ a {
     font-family: var(--font-body);
     backdrop-filter: blur(10px);
     border-bottom: 1px solid rgba(201, 51, 51, 0.08);
+    overflow: visible;
 }
 
 .navbar.scrolled {
@@ -125,10 +126,11 @@ a {
     margin-right: 60px;
 }
 .navbar .logo img {
-    height: 90px;
+    height: 190px;
     width: auto;
     display: block;
     object-fit: contain;
+    transform: translateY(8px);
 }
 
 .main-nav {
@@ -1397,7 +1399,8 @@ a {
         gap: 12px;
     }
     .navbar .logo img {
-        height: 100px;
+        height: 170px;
+        transform: translateY(8px);
     }
     .navbar .logo {
         margin-right: 0;
@@ -1443,7 +1446,8 @@ a {
         gap: 10px;
     }
     .navbar .logo img {
-        height: 80px;
+        height: 140px;
+        transform: translateY(6px);
     }
     body {
         padding-top: 72px;
