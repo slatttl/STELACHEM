@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Reklamačný poriadok – Stelachem</title>
     <link rel="stylesheet" href="style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;700&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@400;600;700;800&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <script src="lang.js"></script>
 </head>
 <body>
@@ -37,9 +37,10 @@
         <a href="index.html" class="logo"><img src="assets/images/logo.png" alt="Stelachem"></a>
 
         <nav class="main-nav">
-            <a href="index.html" data-i18n="home">Domov</a>
-            <a href="onas.html" data-i18n="about">O nás</a>
-            <a href="kontakt.html" data-i18n="contact">Kontakty</a>
+            <a href="index.html" data-i18n="home">DOMOV</a>
+            <a href="onas.html" data-i18n="about">O NÁS</a>
+            <a href="certifikaty.html" data-i18n="certificates">CERTIFIKÁTY</a>
+            <a href="kontakt.html" data-i18n="contact">KONTAKTY</a>
         </nav>
 
         <div class="nav-right">
@@ -200,25 +201,17 @@
     <footer class="footer">
         <div class="footer-content">
             <section class="footer-section">
-                <h3>Informácie</h3>
+                <h3 data-i18n="information">Informácie</h3>
                 <ul>
-                    <li><a href="vseob-podm.html">Všeobecné obchodné podmienky</a></li>
-                    <li><a href="ochrana-osobnych-udajov.html">Ochrana osobných údajov a Cookies</a></li>
-                    <li><a href="reklamacny-poriadok.html">Reklamačný poriadok</a></li>
-                    <li><a href="assets/2025-07-08-formular-na-odstupenie-od-zmluvy.pdf">Formulár na odstúpenie od zmluvy</a></li>
-                    <li><a href="assets/2025-07-08-reklamacny-formular.pdf">Reklamačný formulár</a></li>
+                    <li><a href="vseob-podm.html" data-i18n="termsConditions">Všeobecné obchodné podmienky</a></li>
+                    <li><a href="ochrana-osobnych-udajov.html" data-i18n="privacyCookies">Ochrana osobných údajov a Cookies</a></li>
+                    <li><a href="reklamacny-poriadok.html" data-i18n="complaintsProcedure">Reklamačný poriadok</a></li>
+                    <li><a href="assets/2025-07-08-formular-na-odstupenie-od-zmluvy.pdf" data-i18n="withdrawalForm">Formulár na odstúpenie od zmluvy</a></li>
+                    <li><a href="assets/2025-07-08-reklamacny-formular.pdf" data-i18n="complaintForm">Reklamačný formulár</a></li>
                 </ul>
             </section>
 
-            <section class="footer-section">
-                <h3>Sme tu pre vás</h3>
-                <ul>
-                    <li><a href="onas.html" data-i18n="aboutFooter">O nás</a></li>
-                    <li><a href="#">FAQ</a></li>
-                    <li><a href="#">Podpora</a></li>
-                    <li><a href="kontakt.html" data-i18n="contactFooter">Kontaktujte nás</a></li>
-                </ul>
-            </section>
+            
 
             <section class="footer-section">
                 <h3 data-i18n="quickLinks">Rýchle odkazy</h3>
@@ -226,17 +219,38 @@
                     <li><a href="index.html" data-i18n="homeFooter">Domov</a></li>
                     <li><a href="onas.html" data-i18n="aboutFooter">O nás</a></li>
                     <li><a href="kontakt.html" data-i18n="contactFooter">Kontakty</a></li>
-                    <li><a href="#" data-i18n="discounts">Zľavy</a></li>
+                
                 </ul>
             </section>
 
-            <section class="footer-section">
-                <h3 data-i18n="contactInfo">Kontaktné informácie</h3>
-                <p class="footer-contact-company" data-i18n="companyName">STELACHEM spol. s r.o.</p>
-                <p data-i18n="companyAddress">Karpatská nám. 10A<br>831 06 Bratislava</p>
-                <p><a href="tel:+421903481012" data-i18n="phone">00421 903 481 012</a></p>
-                <p><a href="mailto:stelachem@stelachem.sk" data-i18n="email">stelachem@stelachem.sk</a></p>
-            </section>
+        </section>
+        <section class="footer-section">
+            <h3 data-i18n="openingHours">Otváracie hodiny</h3>
+            <div class="hours-group">
+                <p><strong data-i18n="firmLabel">FIRMA</strong></p>
+                <p data-i18n="hoursCompanyWeekdays">Po – Št: 7:00 – 15:30</p>
+                <p data-i18n="hoursCompanyFriday">Pi: 7:00 – 13:00</p>
+            </div>
+            <div class="hours-group" style="margin-top: 10px;">
+                <p><strong data-i18n="warehouseLabel">SKLAD</strong></p>
+                <p data-i18n="hoursWarehouseWeekdays">Po – Št: 8:30 – 11:30 | 12:00 – 14:30</p>
+                <p data-i18n="hoursWarehouseFriday">Pi: 8:30 – 11:30 | 12:00 – 12:30</p>
+            </div>
+        </section>
+        <section class="footer-section">
+            <h3 data-i18n="contactInfo">Kontaktné informácie</h3>
+            <p class="footer-contact-company" data-i18n="companyName">STELACHEM spol. s r.o.</p>
+            <p data-i18n="facturatecompanyAddress">Fakturčná adresa: Karpatská nám. 10A<br>831 06 Bratislava</p>
+            <p data-i18n="postalcompanyAddress">Poštová adresa: Glejovka 18,P.O.Box 98<br>902 03 Pezinok</p>
+            <p data-i18n="ncompanyAddress">Adresa prevádzky: Glejovka 18<br>902 03 Pezinok</p>
+            <p>
+                <span>IČO: 12345678</span><br>
+                <span>DIČ: 2021234567</span><br>
+                <span>IČ DPH: SK2021234567</span>
+            </p>
+            <p><a href="tel:+421903481012" data-i18n="phone">00421 903 481 012</a></p>
+            <p><a href="mailto:stelachem@stelachem.sk" data-i18n="email">stelachem@stelachem.sk</a></p>
+        </section>
         </div>
         <div class="footer-bottom">
             <p data-i18n="copyright">&copy; 2026 Stelachem.sk, Všetky práva vyhradené.</p>

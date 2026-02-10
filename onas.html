@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>O nás – Stelachem</title>
     <link rel="stylesheet" href="style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;700&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@400;600;700;800&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <script src="lang.js"></script>
 </head>
 <body>
@@ -38,9 +38,10 @@
         <a href="index.html" class="logo"><img src="assets/images/logo.png" alt="Stelachem"></a>
 
         <nav class="main-nav">
-            <a href="index.html" data-i18n="home">Domov</a>
-            <a href="onas.html" data-i18n="about">O nás</a>
-            <a href="kontakt.html" data-i18n="contact">Kontakty</a>
+            <a href="index.html" data-i18n="home">DOMOV</a>
+            <a href="onas.html" data-i18n="about">O NÁS</a>
+            <a href="certifikaty.html" data-i18n="certificates">CERTIFIKÁTY</a>
+            <a href="kontakt.html" data-i18n="contact">KONTAKTY</a>
         </nav>
 
         <div class="nav-right">
@@ -64,47 +65,92 @@
     </header>
 
     <!-- HERO SEKCIa -->
-    <section class="hero hero--compact">
-        <div class="hero-content">
-            <h1 data-i18n="aboutPageTitle">O NÁS</h1>
+    <section class="hero hero--compact hero--image-only">
+        <div class="hero-content text-bordered">
+            <h1 style="color: var(--brand-red);" data-i18n="aboutPageTitle">O NÁS</h1>
         </div>
 
         <div class="hero-bg"></div>
     </section>
 
     <!-- Zvyšok obsahu O nás -->
-    <section class="onas-bg">
-        <div class="onas-content">
-            <div class="onas-block">
-                <h3 data-i18n="block1Title">Všetko pre laboratórium – pod jednou strechou.</h3>
-                <p data-i18n="block1Text">
-                    Od základných chemikálií až po špičkové prístroje – pomáhame laboratóriám naprieč všetkými odvetviami zabezpečiť hladký a efektívny chod. 
-                    Či už pôsobíte vo zdravotníctve, farmácii, priemysle, školstve alebo vo výskume, u nás nájdete všetko, čo potrebujete.
+    <section class="onas-bg about-shell">
+        <div class="about-split">
+            <div class="about-panel">
+                <span class="about-eyebrow" data-i18n="aboutEyebrow">O Stelachem</span>
+                <h2 data-i18n="aboutTitle">Presná chémia s ľudskou podporou</h2>
+                <p data-i18n="aboutIntro">
+                    Spájame overených výrobcov, bezpečné zaobchádzanie a praktické poradenstvo, aby vaše laboratórium fungovalo plynule a s konzistentnými výsledkami.
+                    Či pôsobíte v zdravotníctve, farmácii, priemysle alebo výskume, pomáhame vám zostať sústredení na vedu.
                 </p>
+
+                <div class="about-stats">
+                    <div class="about-stat">
+                        <strong data-i18n="aboutStat1Title">20+ rokov</strong>
+                        <span data-i18n="aboutStat1Text">praxe v odbore</span>
+                    </div>
+                    <div class="about-stat">
+                        <strong data-i18n="aboutStat2Title">Exkluzívni partneri</strong>
+                        <span data-i18n="aboutStat2Text">MIKROCHEM, ACROS, Thermo</span>
+                    </div>
+                    <div class="about-stat">
+                        <strong data-i18n="aboutStat3Title">Spoľahlivé dodávky</strong>
+                        <span data-i18n="aboutStat3Text">stabilné dodacie okná</span>
+                    </div>
+                </div>
+
+                <div class="about-highlights">
+                    <div class="about-highlight">
+                        <h3 data-i18n="aboutHighlight1Title">Portfólio pripravené pre lab</h3>
+                        <p data-i18n="aboutHighlight1Text">Reagencie, prístroje a spotrebný materiál vybrané pre každodenné laboratórne procesy a regulované prostredie.</p>
+                    </div>
+                    <div class="about-highlight">
+                        <h3 data-i18n="aboutHighlight2Title">Kvalita na prvom mieste</h3>
+                        <p data-i18n="aboutHighlight2Text">Audity, dokumentácia a dohľadateľnosť, ktoré udržia vašu prácu v súlade a spoľahlivú.</p>
+                    </div>
+                    <div class="about-highlight">
+                        <h3 data-i18n="aboutHighlight3Title">Ľudia, ktorým môžete zavolať</h3>
+                        <p data-i18n="aboutHighlight3Text">Priame poradenstvo, keď ho najviac potrebujete – od výberu po optimalizáciu procesu.</p>
+                    </div>
+                </div>
             </div>
 
-            <div class="onas-block">
-                <h3 data-i18n="block2Title">Špecialisti na chémiu</h3>
-                <p data-i18n="block2Text">
-                    S hrdosťou pôsobíme ako výhradný distribútor slovenského výrobcu MIKROCHEM, svetového lídra ACROS Organics a portfólia ThermoScientific. 
-                    Vďaka týmto partnerstvám vám vieme ponúknuť kvalitné a overené chemikálie a laboratórne produkty, ktoré sú zárukou spoľahlivosti.
-                </p>
+            <div class="about-visual">
+                <div class="about-image-stack">
+                    <img src="assets/images/laboratornepristroje.avif" alt="Laboratory instruments">
+                    <img src="assets/images/spotrebnymaterial.avif" alt="Laboratory consumables">
+                </div>
+                <div class="about-panel-card">
+                    <h3 data-i18n="aboutPanelCardTitle">Ako podporujeme váš workflow</h3>
+                    <ul>
+                        <li data-i18n="aboutPanelCardItem1">Technické poradenstvo pri výbere metódy a produktov.</li>
+                        <li data-i18n="aboutPanelCardItem2">Rýchly prístup ku kritickým zásobám a špecialitám.</li>
+                        <li data-i18n="aboutPanelCardItem3">Jasná dokumentácia pre audity a compliance.</li>
+                        <li data-i18n="aboutPanelCardItem4">Personalizované plánovanie dodávok pre projekty.</li>
+                    </ul>
+                </div>
             </div>
+        </div>
+    </section>
 
-            <div class="onas-block">
-                <h3 data-i18n="block3Title">Odborné poradenstvo ako pridaná hodnota</h3>
-                <p data-i18n="block3Text">
-                    Náš tím skúsených odborníkov je pripravený poradiť pri výbere správneho riešenia aj v tých najnáročnejších situáciách. 
-                    Sme tu, aby vaše laboratórium fungovalo bez problémov – bezpečne a efektívne.
-                </p>
+    <section class="map-section">
+        <div class="map-container">
+            <div class="map-card">
+                <h2 class="map-title" data-i18n="mapTitle">Kde nás nájdete</h2>
+                <p class="map-text" data-i18n="mapText">Navštívte nás na adrese Glejovka 18, Pezinok. Radi vám pomôžeme osobne aj s odborným poradenstvom.</p>
+                <div class="map-address">
+                    <span>STELACHEM spol. s r.o.</span>
+                    <span>Glejovka 18</span>
+                    <span>902 03 Pezinok</span>
+                </div>
             </div>
-
-            <div class="onas-block">
-                <h3 data-i18n="block4Title">Kvalita a bezpečnosť na prvom mieste</h3>
-                <p data-i18n="block4Text">
-                    Naše aktivity sú riadené podľa najvyšších štandardov kvality a environmentálneho manažérstva. 
-                    Pravidelne prechádzame auditmi, aby sme vám mohli garantovať spoľahlivosť a bezpečnosť našich riešení.
-                </p>
+            <div class="map-embed" aria-label="Google mapa: Glejovka 18, Pezinok">
+                <iframe
+                    title="Google mapa - Glejovka 18, Pezinok"
+                    src="https://www.google.com/maps?q=Glejovka%2018%2C%20Pezinok&output=embed"
+                    loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade"
+                ></iframe>
             </div>
         </div>
     </section>
@@ -133,14 +179,33 @@
                     
                 </ul>
             </section>
-
-            <section class="footer-section">
-                <h3 data-i18n="contactInfo">Kontaktné informácie</h3>
-                <p class="footer-contact-company" data-i18n="companyName">STELACHEM spol. s r.o.</p>
-                <p data-i18n="companyAddress">Karpatská nám. 10A<br>831 06 Bratislava</p>
-                <p><a href="tel:+421903481012" data-i18n="phone">00421 903 481 012</a></p>
-                <p><a href="mailto:stelachem@stelachem.sk" data-i18n="email">stelachem@stelachem.sk</a></p>
-            </section>
+        <section class="footer-section">
+            <h3 data-i18n="openingHours">Otváracie hodiny</h3>
+            <div class="hours-group">
+                <p><strong data-i18n="firmLabel">FIRMA</strong></p>
+                <p data-i18n="hoursCompanyWeekdays">Po – Št: 7:00 – 15:30</p>
+                <p data-i18n="hoursCompanyFriday">Pi: 7:00 – 13:00</p>
+            </div>
+            <div class="hours-group" style="margin-top: 10px;">
+                <p><strong data-i18n="warehouseLabel">SKLAD</strong></p>
+                <p data-i18n="hoursWarehouseWeekdays">Po – Št: 8:30 – 11:30 | 12:00 – 14:30</p>
+                <p data-i18n="hoursWarehouseFriday">Pi: 8:30 – 11:30 | 12:00 – 12:30</p>
+            </div>
+        </section>
+        <section class="footer-section">
+            <h3 data-i18n="contactInfo">Kontaktné informácie</h3>
+            <p class="footer-contact-company" data-i18n="companyName">STELACHEM spol. s r.o.</p>
+            <p data-i18n="facturatecompanyAddress">Fakturčná adresa: Karpatská nám. 10A<br>831 06 Bratislava</p>
+            <p data-i18n="postalcompanyAddress">Poštová adresa: Glejovka 18,P.O.Box 98<br>902 03 Pezinok</p>
+            <p data-i18n="ncompanyAddress">Adresa prevádzky: Glejovka 18<br>902 03 Pezinok</p>
+            <p>
+                <span>IČO: 12345678</span><br>
+                <span>DIČ: 2021234567</span><br>
+                <span>IČ DPH: SK2021234567</span>
+            </p>
+            <p><a href="tel:+421903481012" data-i18n="phone">00421 903 481 012</a></p>
+            <p><a href="mailto:stelachem@stelachem.sk" data-i18n="email">stelachem@stelachem.sk</a></p>
+        </section>
                 
         </div>
         <div class="footer-bottom">

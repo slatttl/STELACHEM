@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Kontakty – Stelachem</title>
     <link rel="stylesheet" href="style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;700&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@400;600;700;800&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <script src="lang.js"></script>
 </head>
 <body>
@@ -19,7 +19,7 @@
         }
     });
 
-    // set active nav link based on current path
+    
     (function() {
         const links = document.querySelectorAll('.navbar nav a');
         const path = window.location.pathname.split('/').pop() || 'index.html';
@@ -33,14 +33,14 @@
 </script>
 
 
-    <!-- NAVBAR -->
     <header class="navbar">
         <a href="index.html" class="logo"><img src="assets/images/logo.png" alt="Stelachem"></a>
 
         <nav class="main-nav">
-            <a href="index.html" data-i18n="home">Domov</a>
-            <a href="onas.html" data-i18n="about">O nás</a>
-            <a href="kontakt.html" data-i18n="contact">Kontakty</a>
+            <a href="index.html" data-i18n="home">DOMOV</a>
+            <a href="onas.html" data-i18n="about">O NÁS</a>
+            <a href="certifikaty.html" data-i18n="certificates">CERTIFIKÁTY</a>
+            <a href="kontakt.html" data-i18n="contact">KONTAKTY</a>
         </nav>
 
         <div class="nav-right">
@@ -63,15 +63,15 @@
         </div>
     </header>
 
-    <!-- Hero sekcia – rovnaké pozadie ako O nás / Domov -->
-    <section class="hero hero--compact">
-        <div class="hero-content">
-            <h1 data-i18n="contactPageTitle">KONTAKTY</h1>
+    
+    <section class="hero hero--compact hero--image-only">
+        <div class="hero-content text-bordered">
+            <h1 style="color: var(--brand-red);" data-i18n="contactPageTitle">KONTAKTY</h1>
         </div>
         <div class="hero-bg"></div>
     </section>
 
-    <!-- Obsah – sekcie s priesvitnými boxami -->
+   
     <section class="onas-bg">
         <div class="kontakt-content">
             <section class="kontakt-section">
@@ -180,14 +180,33 @@
                     
                 </ul>
             </section>
-
-            <section class="footer-section">
-                <h3 data-i18n="contactInfo">Kontaktné informácie</h3>
-                <p class="footer-contact-company" data-i18n="companyName">STELACHEM spol. s r.o.</p>
-                <p data-i18n="companyAddress">Karpatská nám. 10A<br>831 06 Bratislava</p>
-                <p><a href="tel:+421903481012" data-i18n="phone">00421 903 481 012</a></p>
-                <p><a href="mailto:stelachem@stelachem.sk" data-i18n="email">stelachem@stelachem.sk</a></p>
-            </section>
+        <section class="footer-section">
+            <h3 data-i18n="openingHours">Otváracie hodiny</h3>
+            <div class="hours-group">
+                <p><strong data-i18n="firmLabel">FIRMA</strong></p>
+                <p data-i18n="hoursCompanyWeekdays">Po – Št: 7:00 – 15:30</p>
+                <p data-i18n="hoursCompanyFriday">Pi: 7:00 – 13:00</p>
+            </div>
+            <div class="hours-group" style="margin-top: 10px;">
+                <p><strong data-i18n="warehouseLabel">SKLAD</strong></p>
+                <p data-i18n="hoursWarehouseWeekdays">Po – Št: 8:30 – 11:30 | 12:00 – 14:30</p>
+                <p data-i18n="hoursWarehouseFriday">Pi: 8:30 – 11:30 | 12:00 – 12:30</p>
+            </div>
+        </section>
+        <section class="footer-section">
+            <h3 data-i18n="contactInfo">Kontaktné informácie</h3>
+            <p class="footer-contact-company" data-i18n="companyName">STELACHEM spol. s r.o.</p>
+            <p data-i18n="facturatecompanyAddress">Fakturčná adresa: Karpatská nám. 10A<br>831 06 Bratislava</p>
+            <p data-i18n="postalcompanyAddress">Poštová adresa: Glejovka 18,P.O.Box 98<br>902 03 Pezinok</p>
+            <p data-i18n="ncompanyAddress">Adresa prevádzky: Glejovka 18<br>902 03 Pezinok</p>
+            <p>
+                <span>IČO: 12345678</span><br>
+                <span>DIČ: 2021234567</span><br>
+                <span>IČ DPH: SK2021234567</span>
+            </p>
+            <p><a href="tel:+421903481012" data-i18n="phone">00421 903 481 012</a></p>
+            <p><a href="mailto:stelachem@stelachem.sk" data-i18n="email">stelachem@stelachem.sk</a></p>
+        </section>
         </div>
         <div class="footer-bottom">
             <p data-i18n="copyright">&copy; 2026 Stelachem.sk, Všetky práva vyhradené.</p>

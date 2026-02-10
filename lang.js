@@ -4,6 +4,7 @@ const translations = {
         // Navigation
         home: 'Domov',
         about: 'O nás',
+        certificates: 'Certifikáty',
         contact: 'Kontakty',
         
         // Hero section
@@ -59,24 +60,121 @@ const translations = {
         contactInfo: 'Kontaktné informácie',
         companyName: 'STELACHEM spol. s r.o.',
         companyAddress: 'Karpatská nám. 10A 831 06 Bratislava',
+        facturatecompanyAddress: 'Fakturačná adresa: Karpatská nám. 10A<br>831 06 Bratislava',
+        postalcompanyAddress: 'Poštová adresa: Glejovka 18, P.O.Box 98<br>902 03 Pezinok',
+        ncompanyAddress: 'Adresa prevádzky: Glejovka 18<br>902 03 Pezinok',
         phone: '00421 903 481 012',
         email: 'stelachem@stelachem.sk',
+        openingHours: 'Otváracie hodiny',
+        firmLabel: 'FIRMA',
+        warehouseLabel: 'SKLAD',
+        hoursCompanyWeekdays: 'Po – Št: 7:00 – 15:30',
+        hoursCompanyFriday: 'Pi: 7:00 – 13:00',
+        hoursWarehouseWeekdays: 'Po – Št: 8:30 – 11:30 | 12:00 – 14:30',
+        hoursWarehouseFriday: 'Pi: 8:30 – 11:30 | 12:00 – 12:30',
         
         copyright: '© 2026 Stelachem.sk, Všetky práva vyhradené.',
         
         // About page
         aboutPageTitle: 'O NÁS',
-        block1Title: 'Všetko pre laboratórium – pod jednou strechou.',
+        block1Title: 'VŠETKO PRE LABORATÓRIUM – POD JEDNOU STRECHOU.',
         block1Text: 'Od základných chemikálií až po špičkové prístroje – pomáhame laboratóriám naprieč všetkými odvetviami zabezpečiť hladký a efektívny chod. Či už pôsobíte vo zdravotníctve, farmácii, priemysle, školstve alebo vo výskume, u nás nájdete všetko, čo potrebujete.',
         
-        block2Title: 'Špecialisti na chémiu',
+        block2Title: 'ŠPECIALISTI NA CHÉMIU',
         block2Text: 'S hrdosťou pôsobíme ako výhradný distribútor slovenského výrobcu MIKROCHEM, svetového lídra ACROS Organics a portfólia ThermoScientific. Vďaka týmto partnerstvám vám vieme ponúknuť kvalitné a overené chemikálie a laboratórne produkty, ktoré sú zárukou spoľahlivosti.',
         
-        block3Title: 'Odborné poradenstvo ako pridaná hodnota',
+        block3Title: 'ODBORNÉ PORADENSTVO AKO PRIDANÁ HODNOTA',
         block3Text: 'Náš tím skúsených odborníkov je pripravený poradiť pri výbere správneho riešenia aj v tých najnáročnejších situáciách. Sme tu, aby vaše laboratórium fungovalo bez problémov – bezpečne a efektívne.',
         
-        block4Title: 'Kvalita a bezpečnosť na prvom mieste',
+        block4Title: 'KVALITA A BEZPEČNOSŤ NA PRVOM MIESTE',
         block4Text: 'Naše aktivity sú riadené podľa najvyšších štandardov kvality a environmentálneho manažérstva. Pravidelne prechádzame auditmi, aby sme vám mohli garantovať spoľahlivosť a bezpečnosť našich riešení.',
+
+        // Certificates page
+        certificatesPageTitle: 'CERTIFIKÁTY',
+        certificatesEyebrow: 'Certifikáty',
+        certificatesTitle: 'CERTIFIKÁTY KVALITY A ENVIRONMENTU',
+        certificatesSubtitle: 'Kliknite na certifikát a otvorí sa PDF dokument.',
+        certIso9001EnTitle: 'ISO 9001:2015 – EN',
+        certIso9001EnText: 'Systém manažérstva kvality v angličtine.',
+        certIso9001SkTitle: 'ISO 9001:2015 – SK',
+        certIso9001SkText: 'Systém manažérstva kvality v slovenčine.',
+        certIso14001EnTitle: 'ISO 14001:2015 – EN',
+        certIso14001EnText: 'Systém environmentálneho manažérstva v angličtine.',
+        certIso14001SkTitle: 'ISO 14001:2015 – SK',
+        certIso14001SkText: 'Systém environmentálneho manažérstva v slovenčine.',
+
+        // Signature section (home)
+        signatureEyebrow: 'Pre laboratóriá aj výrobu',
+        signatureTitle: 'MODERNÁ CHÉMIA, ISTOTA V KAŽDOM KROKU',
+        signatureSubtitle: 'Spájame overených výrobcov, precíznu logistiku a odborné poradenstvo, aby ste mali stabilné výsledky a pokojný chod laboratória.',
+        signatureCard1Title: 'Spoľahlivosť, ktorú vidíte v meraní',
+        signatureCard1Text: 'Každá dodávka prechádza kontrolou kvality a je dohľadateľná od výrobcu až po vaše pracovisko.',
+        signatureCard1Tag1: 'Traceability',
+        signatureCard1Tag2: 'Stabilné šarže',
+        signatureCard2Title: 'Odborné poradenstvo s jasným cieľom',
+        signatureCard2Text: 'Pomôžeme vám vybrať správne chemikálie, nastaviť proces a nájsť riešenie, ktoré šetrí čas aj rozpočet.',
+        signatureCard2Tag1: 'Konzultácie',
+        signatureCard2Tag2: 'Riešenia na mieru',
+        signatureCard3Title: 'Široký sortiment pre celý cyklus práce',
+        signatureCard3Text: 'Od základných činidiel po špeciality, prístroje a spotrebný materiál. Všetko pripravené pre efektívny chod laboratória.',
+        signatureCard3Tag1: 'Komplexná ponuka',
+        signatureCard3Tag2: 'Rýchla dostupnosť',
+        signatureCard4Title: 'Výhradný distribútor pre firmu Mikrochem',
+        signatureCard4Text: 'Zabezpečujeme originálne produkty Mikrochem s plnou dokumentáciou, stabilnými šaržami a rýchlou dostupnosťou.',
+        signatureCard4Tag1: 'MIKROCHEM',
+        signatureCard4Tag2: 'Oficiálny partner',
+        signatureMetric1Title: 'Certifikovaná kvalita',
+        signatureMetric1Text: 'Overené normy a postupy',
+        signatureMetric2Title: 'Individuálny prístup',
+        signatureMetric2Text: 'Riešenia podľa vašich potrieb',
+        signatureMetric3Title: 'Dlhoročná prax',
+        signatureMetric3Text: 'Stabilný partner pre laboratóriá',
+
+        heroPrevLabel: 'Predchádzajúci',
+        heroNextLabel: 'Nasledujúci',
+
+        heroSlides: [
+            {
+                image: 'assets/images/chemia.jpg',
+                title: 'Chemikálie',
+                text: 'Základné aj špecializované chemikálie pre výrobu, výskum a analýzu – od objemových činidiel až po vysoko čisté špičkové produkty.'
+            },
+            {
+                image: 'assets/images/spotrebnymaterial.avif',
+                title: 'Spotrebný materiál',
+                text: 'Rukavice, filtračné materiály, čistiace prostriedky a každodenný spotrebný materiál, na ktorý sa môžete v laboratóriu spoľahnúť.'
+            },
+            {
+                image: 'assets/images/laboratornepistroje.jpg',
+                title: 'Laboratórne prístroje',
+                text: 'Presná meracia technika a moderné laboratórne prístroje, ktoré posúvajú vašu analýzu, kontrolu kvality a výskum na vyššiu úroveň.'
+            }
+        ],
+
+        // About split section
+        aboutEyebrow: 'O Stelachem',
+        aboutTitle: 'PRESNÁ CHÉMIA S ĽUDSKOU PODPOROU',
+        aboutIntro: 'Spájame overených výrobcov, bezpečné zaobchádzanie a praktické poradenstvo, aby vaše laboratórium fungovalo plynule a s konzistentnými výsledkami. Či pôsobíte v zdravotníctve, farmácii, priemysle alebo výskume, pomáhame vám zostať sústredení na vedu.',
+        aboutStat1Title: '20+ rokov',
+        aboutStat1Text: 'praxe v odbore',
+        aboutStat2Title: 'Exkluzívni partneri',
+        aboutStat2Text: 'MIKROCHEM, ACROS, Thermo',
+        aboutStat3Title: 'Spoľahlivé dodávky',
+        aboutStat3Text: 'stabilné dodacie okná',
+        aboutHighlight1Title: 'PORTFÓLIO PRIPRAVENÉ PRE LAB',
+        aboutHighlight1Text: 'Reagencie, prístroje a spotrebný materiál vybrané pre každodenné laboratórne procesy a regulované prostredie.',
+        aboutHighlight2Title: 'KVALITA NA PRVOM MIESTE',
+        aboutHighlight2Text: 'Audity, dokumentácia a dohľadateľnosť, ktoré udržia vašu prácu v súlade a spoľahlivú.',
+        aboutHighlight3Title: 'ĽUDIA, KTORÝM MÔŽETE ZAVOLAŤ',
+        aboutHighlight3Text: 'Priame poradenstvo, keď ho najviac potrebujete – od výberu po optimalizáciu procesu.',
+        aboutPanelCardTitle: 'AKO PODPORUJEME VÁŠ WORKFLOW',
+        aboutPanelCardItem1: 'Technické poradenstvo pri výbere metódy a produktov.',
+        aboutPanelCardItem2: 'Rýchly prístup ku kritickým zásobám a špecialitám.',
+        aboutPanelCardItem3: 'Jasná dokumentácia pre audity a compliance.',
+        aboutPanelCardItem4: 'Personalizované plánovanie dodávok pre projekty.',
+
+        mapTitle: 'KDE NÁS NÁJDETE',
+        mapText: 'Navštívte nás na adrese Glejovka 18, Pezinok. Radi vám pomôžeme osobne aj s odborným poradenstvom.',
         
         // Contact page
         contactPageTitle: 'KONTAKTY',
@@ -98,6 +196,7 @@ const translations = {
         // Navigation
         home: 'Home',
         about: 'About Us',
+        certificates: 'Certificates',
         contact: 'Contact',
         
         // Hero section
@@ -153,24 +252,121 @@ const translations = {
         contactInfo: 'Contact Information',
         companyName: 'STELACHEM spol. s r.o.',
         companyAddress: 'Karpatská nám. 10A 831 06 Bratislava',
+        facturatecompanyAddress: 'Billing address: Karpatská nám. 10A<br>831 06 Bratislava',
+        postalcompanyAddress: 'Postal address: Glejovka 18, P.O.Box 98<br>902 03 Pezinok',
+        ncompanyAddress: 'Operating address: Glejovka 18<br>902 03 Pezinok',
         phone: '00421 903 481 012',
         email: 'stelachem@stelachem.sk',
+        openingHours: 'Opening Hours',
+        firmLabel: 'COMPANY',
+        warehouseLabel: 'WAREHOUSE',
+        hoursCompanyWeekdays: 'Mon – Thu: 7:00 – 15:30',
+        hoursCompanyFriday: 'Fri: 7:00 – 13:00',
+        hoursWarehouseWeekdays: 'Mon – Thu: 8:30 – 11:30 | 12:00 – 14:30',
+        hoursWarehouseFriday: 'Fri: 8:30 – 11:30 | 12:00 – 12:30',
         
         copyright: '© 2026 Stelachem.sk, All rights reserved.',
         
         // About page
         aboutPageTitle: 'ABOUT US',
-        block1Title: 'Everything for a laboratory – under one roof.',
+        block1Title: 'EVERYTHING FOR A LABORATORY – UNDER ONE ROOF.',
         block1Text: 'From basic chemicals to cutting-edge instruments – we help laboratories across all industries ensure smooth and efficient operation. Whether you work in healthcare, pharmaceuticals, industry, education or research, you\'ll find everything you need with us.',
         
-        block2Title: 'Chemistry Specialists',
+        block2Title: 'CHEMISTRY SPECIALISTS',
         block2Text: 'We are proud to be an exclusive distributor of the Slovak manufacturer MIKROCHEM, world leader ACROS Organics and ThermoScientific portfolio. Thanks to these partnerships, we can offer you quality and proven chemicals and laboratory products that are a guarantee of reliability.',
         
-        block3Title: 'Expert Advice as Added Value',
+        block3Title: 'EXPERT ADVICE AS ADDED VALUE',
         block3Text: 'Our team of experienced specialists is ready to advise on the selection of the right solution even in the most challenging situations. We are here to make your laboratory work smoothly – safely and efficiently.',
         
-        block4Title: 'Quality and Safety First',
+        block4Title: 'QUALITY AND SAFETY FIRST',
         block4Text: 'Our activities are governed by the highest standards of quality and environmental management. We regularly undergo audits to guarantee you reliability and safety of our solutions.',
+
+        // Certificates page
+        certificatesPageTitle: 'CERTIFICATES',
+        certificatesEyebrow: 'Certificates',
+        certificatesTitle: 'QUALITY AND ENVIRONMENTAL CERTIFICATES',
+        certificatesSubtitle: 'Click a certificate to open the PDF document.',
+        certIso9001EnTitle: 'ISO 9001:2015 – EN',
+        certIso9001EnText: 'Quality management system in English.',
+        certIso9001SkTitle: 'ISO 9001:2015 – SK',
+        certIso9001SkText: 'Quality management system in Slovak.',
+        certIso14001EnTitle: 'ISO 14001:2015 – EN',
+        certIso14001EnText: 'Environmental management system in English.',
+        certIso14001SkTitle: 'ISO 14001:2015 – SK',
+        certIso14001SkText: 'Environmental management system in Slovak.',
+
+        // Signature section (home)
+        signatureEyebrow: 'For labs and industry',
+        signatureTitle: 'Modern chemistry, confidence at every step',
+        signatureSubtitle: 'We connect trusted manufacturers, precise logistics, and expert guidance so your lab delivers stable results with calm, reliable operations.',
+        signatureCard1Title: 'Reliability you can see in the data',
+        signatureCard1Text: 'Every delivery is quality-checked and traceable from manufacturer to your bench.',
+        signatureCard1Tag1: 'Traceability',
+        signatureCard1Tag2: 'Stable batches',
+        signatureCard2Title: 'Expert guidance with a clear outcome',
+        signatureCard2Text: 'We help you choose the right chemicals, set the process, and find a solution that saves time and budget.',
+        signatureCard2Tag1: 'Consulting',
+        signatureCard2Tag2: 'Tailored solutions',
+        signatureCard3Title: 'Wide assortment for the full workflow',
+        signatureCard3Text: 'From reagents and specialties to instruments and consumables. Everything ready for an efficient lab cycle.',
+        signatureCard3Tag1: 'Complete portfolio',
+        signatureCard3Tag2: 'Fast availability',
+        signatureCard4Title: 'Exclusive distributor for Mikrochem',
+        signatureCard4Text: 'We deliver original Mikrochem products with full documentation, stable batches, and fast availability.',
+        signatureCard4Tag1: 'MIKROCHEM',
+        signatureCard4Tag2: 'Official partner',
+        signatureMetric1Title: 'Certified quality',
+        signatureMetric1Text: 'Validated standards',
+        signatureMetric2Title: 'Individual approach',
+        signatureMetric2Text: 'Solutions that fit you',
+        signatureMetric3Title: 'Years of experience',
+        signatureMetric3Text: 'Stable partner for labs',
+
+        heroPrevLabel: 'Previous',
+        heroNextLabel: 'Next',
+
+        heroSlides: [
+            {
+                image: 'assets/images/chemia.jpg',
+                title: 'Chemicals',
+                text: 'Essential and specialized chemicals for production, research, and analysis – from bulk reagents to high-purity products.'
+            },
+            {
+                image: 'assets/images/spotrebnymaterial.avif',
+                title: 'Consumables',
+                text: 'Gloves, filtration materials, cleaning agents, and daily lab consumables you can rely on.'
+            },
+            {
+                image: 'assets/images/laboratornepistroje.jpg',
+                title: 'Laboratory instruments',
+                text: 'Precision measurement and modern instruments that elevate analysis, QA, and research.'
+            }
+        ],
+
+        // About split section
+        aboutEyebrow: 'About Stelachem',
+        aboutTitle: 'PRECISION CHEMISTRY WITH HUMAN SUPPORT',
+        aboutIntro: 'We combine trusted manufacturers, safe handling, and hands-on guidance so your lab runs smoothly and delivers consistent results. Whether you work in healthcare, pharma, industry, or research, we help you stay focused on the science.',
+        aboutStat1Title: '20+ years',
+        aboutStat1Text: 'industry practice',
+        aboutStat2Title: 'Exclusive partners',
+        aboutStat2Text: 'MIKROCHEM, ACROS, Thermo',
+        aboutStat3Title: 'Reliable delivery',
+        aboutStat3Text: 'stable supply windows',
+        aboutHighlight1Title: 'LAB-READY PORTFOLIO',
+        aboutHighlight1Text: 'Reagents, instruments, and consumables selected for daily lab workflows and regulated environments.',
+        aboutHighlight2Title: 'QUALITY-FIRST PROCESS',
+        aboutHighlight2Text: 'Audits, documentation, and traceability that keep your work compliant and dependable.',
+        aboutHighlight3Title: 'PEOPLE YOU CAN CALL',
+        aboutHighlight3Text: 'Direct advice when you need it most, from selection to process optimization.',
+        aboutPanelCardTitle: 'HOW WE SUPPORT YOUR WORKFLOW',
+        aboutPanelCardItem1: 'Technical guidance for method and product selection.',
+        aboutPanelCardItem2: 'Fast access to critical stock and specialty compounds.',
+        aboutPanelCardItem3: 'Clear documentation for audits and compliance.',
+        aboutPanelCardItem4: 'Personalized supply planning for ongoing projects.',
+
+        mapTitle: 'WHERE TO FIND US',
+        mapText: 'Visit us at Glejovka 18, Pezinok. We are happy to help in person with technical guidance.',
         
         // Contact page
         contactPageTitle: 'CONTACTS',
@@ -200,6 +396,7 @@ function setLanguage(lang) {
     localStorage.setItem('lang', lang);
     updatePageLanguage(lang);
     updateLanguageButtons(lang);
+    document.dispatchEvent(new CustomEvent('languageChange', { detail: { lang } }));
 }
 
 // Update all translatable elements on the page
@@ -212,6 +409,19 @@ function updatePageLanguage(lang) {
         if (t[key]) {
             el.textContent = t[key];
         }
+    });
+
+    document.querySelectorAll('[data-i18n-attr]').forEach(el => {
+        const key = el.getAttribute('data-i18n');
+        const attr = el.getAttribute('data-i18n-attr');
+        if (t[key] && attr) {
+            el.setAttribute(attr, t[key]);
+        }
+    });
+
+    document.querySelectorAll('.lang-block[data-lang]').forEach(el => {
+        const isActive = el.getAttribute('data-lang') === lang;
+        el.hidden = !isActive;
     });
 
     // Update HTML lang attribute

@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Stelachem</title>
     <link rel="stylesheet" href="style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;700&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@400;600;700;800&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <script src="lang.js"></script>
 </head>
 <body>
@@ -37,9 +37,10 @@
     <header class="navbar">
         <a href="index.html" class="logo"><img src="assets/images/logo.png" alt="Stelachem"></a>
         <nav class="main-nav">
-            <a href="index.html" data-i18n="home">Domov</a>
-            <a href="onas.html" data-i18n="about">O nás</a>
-            <a href="kontakt.html" data-i18n="contact">Kontakty</a>
+            <a href="index.html" data-i18n="home">DOMOV</a>
+            <a href="onas.html" data-i18n="about">O NÁS</a>
+            <a href="certifikaty.html" data-i18n="certificates">CERTIFIKÁTY</a>
+            <a href="kontakt.html" data-i18n="contact">KONTAKTY</a>
         </nav>
 
         <div class="nav-right">
@@ -62,116 +63,110 @@
         </div>
     </header>
 
-    <!-- HERO SEKCIa -->
-    <section class="hero hero--compact">
-        <div class="hero-content">
-            <h1 data-i18n="heroTitle">CHEMICKÉ INOVÁCIE PRE VÁŠ POKROK</h1>
+    <!-- HERO SEKCIa (flashcards) -->
+    <section class="hero hero--flashcards">
+        <div class="hero-content text-bordered">
+            <h1 style="color: var(--brand-red);" data-i18n="heroTitle">CHEMICKÉ INOVÁCIE PRE VÁŠ POKROK</h1>
             <p data-i18n="heroSubtitle">Moderné riešenia, certifikovaná kvalita a odborné poradenstvo pre váš priemysel.</p>
         </div>
 
-        <div class="hero-bg"></div>
+        <!-- dynamic hero background + caption (click hero to advance) -->
+        <div class="hero-caption" aria-hidden="false">
+            <div class="hero-caption-inner">
+                <strong id="hero-caption-title">Chémia</strong>
+                <p id="hero-caption-text">Široký sortiment pre priemysel a laboratóriá.</p>
+            </div>
+        </div>
+
+        <!-- controls: previous / next -->
+        <button class="hero-control hero-prev" aria-label= data-i18n="heroPrevLabel" data-i18n-attr="aria-label">‹</button>
+        <button class="hero-control hero-next" aria-label= data-i18n="heroNextLabel" data-i18n-attr="aria-label">›</button>
+
+        <div class="hero-bg">
+            <div class="hero-layer" id="hero-layer-a"></div>
+            <div class="hero-layer" id="hero-layer-b"></div>
+        </div>
     </section>
 
-    <!-- ČÍM SA VYZNAČUJEME -->
-    <section class="features-section">
-        <div class="features-container">
-            <!-- (Hexagon gallery removed as requested) -->
-
-            <!-- Alternating feature rows (hexagon + text) -->
-            <div class="onas-features">
-                <div class="onas-feature">
-                    <div class="onas-hexagon">
-                        <div class="hexagon-image">
-                            <img src="assets/images/chemlab1.avif" alt="Spoľahlivosť">
-                        </div>
-                    </div>
-                    <div class="onas-text">
-                        <h3 class="onas-feature-title" data-i18n="reliability">SPOĽAHLIVOSŤ</h3>
-                        <p data-i18n="reliabilityText">V dynamickom svete priemyslu a výskumu je spoľahlivosť kľúčová. Spolupracujeme s lídrami v distribúcii vysokokvalitných chemikálií pre priemyselné a laboratórne využitie.</p>
-                    </div>
-                </div>
-
-                <div class="onas-feature onas-feature--rev">
-                    <div class="onas-hexagon">
-                        <div class="hexagon-image">
-                            <img src="assets/images/chemlab2.avif" alt="Odborné poradenstvo">
-                        </div>
-                    </div>
-                    <div class="onas-text">
-                        <h3 class="onas-feature-title" data-i18n="expertise">ODBORNÉ PORADENSTVO A PODPORA</h3>
-                        <p data-i18n="expertiseText">Naším cieľom je nielen poskytovať chemikálie, ale aj ponúkať odborné poradenstvo. Náš tím odborníkov rozumie vašim potrebám a dodáva riešenia presne na mieru.</p>
-                    </div>
-                </div>
-
-                <div class="onas-feature">
-                    <div class="onas-hexagon">
-                        <div class="hexagon-image">
-                            <img src="assets/images/chemlab3.avif" alt="Široký sortiment">
-                        </div>
-                    </div>
-                    <div class="onas-text">
-                        <h3 class="onas-feature-title" data-i18n="products">ШИРОKÝ SORTIMENT PRODUKTOV</h3>
-                        <p data-i18n="productsText">Sme hrdí na широký sortiment produktov — od základných chemikálií po špecializované zlúčeniny a ekologicky šetrné riešenia. Zaručujeme kvalitu každej dodávky.</p>
-                    </div>
-                </div>
+    <!-- PREČO STELACHEM -->
+    <section class="signature-section">
+        <div class="signature-container">
+            <div class="signature-header">
+                <span class="signature-eyebrow" data-i18n="signatureEyebrow">Pre laboratóriá aj výrobu</span>
+                <h2 data-i18n="signatureTitle">Moderná chémia, istota v každom kroku</h2>
+                <p data-i18n="signatureSubtitle">Spájame overených výrobcov, precíznu logistiku a odborné poradenstvo, aby ste mali stabilné výsledky a pokojný chod laboratória.</p>
             </div>
 
-            <!-- Ikonky s textom -->
-            <div class="icons-grid">
-                <div class="icon-card">
-                    <div class="icon-wrapper">
-                        <img src="assets/icons/icon-certifikovana-kvalita.png" alt="Certifikovaná kvalita">
+            <div class="signature-grid">
+                <article class="signature-card">
+                    <div class="signature-media">
+                        <img src="assets/images/chemlab1.avif" alt="Spoľahlivé dodávky">
                     </div>
-                    <h4 data-i18n="certifiedQuality">Certifikovaná kvalita</h4>
-                    <p data-i18n="certifiedQualityText">Všetky produkty podliehajú prísnym kvalitativnym testom a sú certifikované podľa medzinárodných noriem.</p>
-                </div>
+                    <div class="signature-body">
+                        <h3 data-i18n="signatureCard1Title">Spoľahlivosť, ktorú vidíte v meraní</h3>
+                        <p data-i18n="signatureCard1Text">Každá dodávka prechádza kontrolou kvality a je dohľadateľná od výrobcu až po vaše pracovisko.</p>
+                        <div class="signature-tags">
+                            <span data-i18n="signatureCard1Tag1">Traceability</span>
+                            <span data-i18n="signatureCard1Tag2">Stabilné šarže</span>
+                        </div>
+                    </div>
+                </article>
 
-                <div class="icon-card">
-                    <div class="icon-wrapper">
-                        <img src="assets/icons/icon-dlhorocne-skusenosti.png" alt="Dlhoročné skúsenosti">
+                <article class="signature-card">
+                    <div class="signature-media">
+                        <img src="assets/images/chemlab2.avif" alt="Odborné poradenstvo">
                     </div>
-                    <h4 data-i18n="experience">Dlhoročné skúsenosti</h4>
-                    <p data-i18n="experienceText">Viac ako 20 rokov praxe v chemickom priemysle. Trusted partner pre stovky firiem.</p>
-                </div>
+                    <div class="signature-body">
+                        <h3 data-i18n="signatureCard2Title">Odborné poradenstvo s jasným cieľom</h3>
+                        <p data-i18n="signatureCard2Text">Pomôžeme vám vybrať správne chemikálie, nastaviť proces a nájsť riešenie, ktoré šetrí čas aj rozpočet.</p>
+                        <div class="signature-tags">
+                            <span data-i18n="signatureCard2Tag1">Konzultácie</span>
+                            <span data-i18n="signatureCard2Tag2">Riešenia na mieru</span>
+                        </div>
+                    </div>
+                </article>
 
-                <div class="icon-card">
-                    <div class="icon-wrapper">
-                        <img src="assets/icons/icon-flexibilita-objednavok.png" alt="Flexibilita objednávok">
+                <article class="signature-card">
+                    <div class="signature-media">
+                        <img src="assets/images/chemlab3.avif" alt="Široký sortiment">
                     </div>
-                    <h4 data-i18n="flexibility">Flexibilita objednávok</h4>
-                    <p data-i18n="flexibilityText">Prispôsobujeme sa vašim potrebám. Možnosť individuálneho balenia a personalizácie.</p>
-                </div>
+                    <div class="signature-body">
+                        <h3 data-i18n="signatureCard3Title">Široký sortiment pre celý cyklus práce</h3>
+                        <p data-i18n="signatureCard3Text">Od základných činidiel po špeciality, prístroje a spotrebný materiál. Všetko pripravené pre efektívny chod laboratória.</p>
+                        <div class="signature-tags">
+                            <span data-i18n="signatureCard3Tag1">Komplexná ponuka</span>
+                            <span data-i18n="signatureCard3Tag2">Rýchla dostupnosť</span>
+                        </div>
+                    </div>
+                </article>
 
-                <div class="icon-card">
-                    <div class="icon-wrapper">
-                        <img src="assets/icons/icon-individualny-pristup.png" alt="Individuálny prístup">
+                <article class="signature-card">
+                    <div class="signature-media signature-media--logo">
+                        <img src="assets/images/mikrochemlogo.png" alt="Mikrochem logo">
                     </div>
-                    <h4 data-i18n="individualApproach">Individuálny prístup</h4>
-                    <p data-i18n="individualApproachText">Každý klient je pre nás jedinečný. Personalizované konzultácie a podpora pri výbere produktov.</p>
-                </div>
+                    <div class="signature-body">
+                        <h3 data-i18n="signatureCard4Title">Výhradný distribútor pre firmu Mikrochem</h3>
+                        <p data-i18n="signatureCard4Text">Zabezpečujeme originálne produkty Mikrochem s plnou dokumentáciou, stabilnými šaržami a rýchlou dostupnosťou.</p>
+                        <div class="signature-tags">
+                            <span data-i18n="signatureCard4Tag1">MIKROCHEM</span>
+                            <span data-i18n="signatureCard4Tag2">Oficiálny partner</span>
+                        </div>
+                    </div>
+                </article>
+            </div>
 
-                <div class="icon-card">
-                    <div class="icon-wrapper">
-                        <img src="assets/icons/icon-odborne-poradenstvo.png" alt="Odborné poradenstvo">
-                    </div>
-                    <h4 data-i18n="expertAdvice">Odborné poradenstvo</h4>
-                    <p data-i18n="expertAdviceText">Náš tím chemikov a odborníkov je stále pripravený pomôcť s technickými otázkami a riešeniami.</p>
+            <div class="signature-strip">
+                <div class="signature-metric">
+                    <strong data-i18n="signatureMetric1Title">Certifikovaná kvalita</strong>
+                    <span data-i18n="signatureMetric1Text">Overené normy a postupy</span>
                 </div>
-
-                <div class="icon-card">
-                    <div class="icon-wrapper">
-                        <img src="assets/icons/icon-siroky-sortiment.png" alt="Široký sortiment">
-                    </div>
-                    <h4 data-i18n="wideRange">Široký sortiment</h4>
-                    <p data-i18n="wideRangeText">Rozsiahly výber chemických produktov a laboratorného vybavenia od svetových výrobcov.</p>
+                <div class="signature-metric">
+                    <strong data-i18n="signatureMetric2Title">Individuálny prístup</strong>
+                    <span data-i18n="signatureMetric2Text">Riešenia podľa vašich potrieb</span>
                 </div>
-
-                <div class="icon-card">
-                    <div class="icon-wrapper">
-                        <img src="assets/icons/icon-vyhradny-distributor.png" alt="Výhradný distribútor">
-                    </div>
-                    <h4 data-i18n="exclusiveDistributor">Výhradný distribútor</h4>
-                    <p data-i18n="exclusiveDistributorText">Oficiálny partner viacerých prémiumových značiek v sektore chemických produktov.</p>
+                <div class="signature-metric">
+                    <strong data-i18n="signatureMetric3Title">Dlhoročná prax</strong>
+                    <span data-i18n="signatureMetric3Text">Stabilný partner pre laboratóriá</span>
                 </div>
             </div>
         </div>
@@ -200,20 +195,155 @@
                 
                 </ul>
             </section>
-
-            <section class="footer-section">
-                <h3 data-i18n="contactInfo">Kontaktné informácie</h3>
-                <p class="footer-contact-company" data-i18n="companyName">STELACHEM spol. s r.o.</p>
-                <p data-i18n="companyAddress">Karpatská nám. 10A<br>831 06 Bratislava</p>
-                <p><a href="tel:+421903481012" data-i18n="phone">00421 903 481 012</a></p>
-                <p><a href="mailto:stelachem@stelachem.sk" data-i18n="email">stelachem@stelachem.sk</a></p>
-            </section>
+        <section class="footer-section">
+            <h3 data-i18n="openingHours">Otváracie hodiny</h3>
+            <div class="hours-group">
+                <p><strong data-i18n="firmLabel">FIRMA</strong></p>
+                <p data-i18n="hoursCompanyWeekdays">Po – Št: 7:00 – 15:30</p>
+                <p data-i18n="hoursCompanyFriday">Pi: 7:00 – 13:00</p>
+            </div>
+            <div class="hours-group" style="margin-top: 10px;">
+                <p><strong data-i18n="warehouseLabel">SKLAD</strong></p>
+                <p data-i18n="hoursWarehouseWeekdays">Po – Št: 8:30 – 11:30 | 12:00 – 14:30</p>
+                <p data-i18n="hoursWarehouseFriday">Pi: 8:30 – 11:30 | 12:00 – 12:30</p>
+            </div>
+        </section>
+        <section class="footer-section">
+            <h3 data-i18n="contactInfo">Kontaktné informácie</h3>
+            <p class="footer-contact-company" data-i18n="companyName">STELACHEM spol. s r.o.</p>
+            <p data-i18n="facturatecompanyAddress">Fakturčná adresa: Karpatská nám. 10A<br>831 06 Bratislava</p>
+            <p data-i18n="postalcompanyAddress">Poštová adresa: Glejovka 18,P.O.Box 98<br>902 03 Pezinok</p>
+            <p data-i18n="ncompanyAddress">Adresa prevádzky: Glejovka 18<br>902 03 Pezinok</p>
+            <p>
+                <span>IČO: 12345678</span><br>
+                <span>DIČ: 2021234567</span><br>
+                <span>IČ DPH: SK2021234567</span>
+            </p>
+            <p><a href="tel:+421903481012" data-i18n="phone">00421 903 481 012</a></p>
+            <p><a href="mailto:stelachem@stelachem.sk" data-i18n="email">stelachem@stelachem.sk</a></p>
+        </section>
+            
         </div>
         <div class="footer-bottom">
             <p data-i18n="copyright">&copy; 2026 Stelachem.sk, Všetky práva vyhradené.</p>
         </div>
     </footer>
-    
+
+    <!-- HERO SLIDESHOW (background + caption) -->
+    <script>
+    (function() {
+        const defaultLang = localStorage.getItem('lang') || 'sk';
+        let slides = (translations[defaultLang] && translations[defaultLang].heroSlides) || [];
+
+        const hero = document.querySelector('.hero--flashcards');
+        if (!hero || !slides.length) return;
+
+        const layerA = document.getElementById('hero-layer-a');
+        const layerB = document.getElementById('hero-layer-b');
+        const captionTitle = document.getElementById('hero-caption-title');
+        const captionText = document.getElementById('hero-caption-text');
+        const prevBtn = hero.querySelector('.hero-prev');
+        const nextBtn = hero.querySelector('.hero-next');
+
+        if (!layerA || !layerB || !captionTitle || !captionText) return;
+
+        let currentIndex = 0;
+        let activeLayer = layerA;
+        let inactiveLayer = layerB;
+        let timerId = null;
+
+        function applySlide(index) {
+            const slide = slides[index];
+            if (!slide) return;
+
+            inactiveLayer.style.backgroundImage = "url('" + slide.image + "')";
+            inactiveLayer.classList.add('show');
+            activeLayer.classList.remove('show');
+
+            const tmp = activeLayer;
+            activeLayer = inactiveLayer;
+            inactiveLayer = tmp;
+
+            captionTitle.textContent = slide.title;
+            captionText.textContent = slide.text;
+        }
+
+        function goTo(index) {
+            const total = slides.length;
+            if (!total) return;
+
+            const normalized = (index + total) % total;
+            if (normalized === currentIndex && activeLayer.classList.contains('show')) return;
+
+            currentIndex = normalized;
+            applySlide(currentIndex);
+        }
+
+        function next() {
+            goTo(currentIndex + 1);
+        }
+
+        function prev() {
+            goTo(currentIndex - 1);
+        }
+
+        function startAuto() {
+            stopAuto();
+            timerId = setInterval(next, 8000);
+        }
+
+        function stopAuto() {
+            if (timerId) {
+                clearInterval(timerId);
+                timerId = null;
+            }
+        }
+
+        // Inicializácia prvého slidu
+        if (slides.length) {
+            layerA.style.backgroundImage = "url('" + slides[0].image + "')";
+            layerA.classList.add('show');
+            captionTitle.textContent = slides[0].title;
+            captionText.textContent = slides[0].text;
+        }
+        startAuto();
+
+        // Ovládacie tlačidlá
+        if (nextBtn) {
+            nextBtn.addEventListener('click', function(e) {
+                e.stopPropagation();
+                next();
+                startAuto();
+            });
+        }
+
+        if (prevBtn) {
+            prevBtn.addEventListener('click', function(e) {
+                e.stopPropagation();
+                prev();
+                startAuto();
+            });
+        }
+
+        // Klik na celý hero posunie na ďalší slide
+        hero.addEventListener('click', function(e) {
+            if (e.target.closest('.hero-control')) return;
+            next();
+            startAuto();
+        });
+
+        document.addEventListener('languageChange', (event) => {
+            const lang = event.detail && event.detail.lang ? event.detail.lang : 'sk';
+            const translatedSlides = translations[lang] && translations[lang].heroSlides;
+            if (!translatedSlides || !translatedSlides.length) return;
+            slides = translatedSlides;
+            currentIndex = 0;
+            applySlide(0);
+            startAuto();
+        });
+    })();
+    </script>
+
     <script>
     // Reveal on scroll: add .reveal when element intersects viewport
     (function(){
